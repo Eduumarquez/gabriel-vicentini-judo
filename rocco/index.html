@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rocco Restaurante | Buffet livre com churrasco em Itapuã, Vila Velha</title>
+<meta name="description" content="Rocco Restaurante: buffet completo com churrasco por um valor único, todos os dias das 11h às 14h30. Rua Dr. Jair de Andrade, 299 – Itapuã, Vila Velha – ES.">
+<meta property="og:title" content="Rocco Restaurante – Itapuã, Vila Velha">
+<meta property="og:description" content="Buffet completo com churrasco por um valor único. Todos os dias, das 11h às 14h30.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --carvao:#17110d;
+    --carvao-2:#221913;
+    --brasa:#e2531f;
+    --brasa-2:#f2873a;
+    --creme:#f6ecdd;
+    --creme-2:#d9c8b0;
+    --linha:rgba(246,236,221,.14);
+    --raio:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;background:var(--carvao);color:var(--creme);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{width:min(1120px,92vw);margin:0 auto}
+  h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.05;letter-spacing:-.01em}
+  .eyebrow{font-size:.78rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--brasa-2)}
+
+  /* NAV */
+  nav{position:fixed;inset:0 0 auto 0;z-index:20;background:rgba(23,17,13,.78);backdrop-filter:blur(10px);border-bottom:1px solid var(--linha)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{font-family:Fraunces,serif;font-weight:900;font-size:1.45rem;letter-spacing:.04em}
+  .logo span{color:var(--brasa)}
+  .nav-links{display:flex;gap:28px;font-size:.92rem;color:var(--creme-2)}
+  .nav-links a:hover{color:var(--creme)}
+  @media(max-width:720px){.nav-links{display:none}}
+
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;font-weight:600;font-size:.97rem;transition:transform .2s,background .2s,box-shadow .2s}
+  .btn-brasa{background:var(--brasa);color:#fff;box-shadow:0 10px 30px -10px rgba(226,83,31,.7)}
+  .btn-brasa:hover{background:#cc4515;transform:translateY(-2px)}
+  .btn-linha{border:1.5px solid var(--linha);color:var(--creme)}
+  .btn-linha:hover{border-color:var(--creme-2);transform:translateY(-2px)}
+  .btn svg{width:18px;height:18px}
+
+  /* HERO */
+  .hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden;padding:120px 0 80px}
+  .hero::before{content:"";position:absolute;inset:auto -10% -40% -10%;height:85%;background:radial-gradient(ellipse at 50% 100%,rgba(226,83,31,.55),rgba(242,135,58,.18) 40%,transparent 70%);filter:blur(10px);animation:pulsa 6s ease-in-out infinite}
+  .hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(246,236,221,.07) 1px,transparent 1px);background-size:22px 22px;mask-image:linear-gradient(to bottom,black,transparent 80%)}
+  @keyframes pulsa{0%,100%{opacity:.85}50%{opacity:1}}
+  .faiscas span{position:absolute;bottom:-10px;width:4px;height:4px;border-radius:50%;background:var(--brasa-2);box-shadow:0 0 10px var(--brasa-2);animation:sobe linear infinite;opacity:0}
+  @keyframes sobe{0%{transform:translateY(0) translateX(0);opacity:0}10%{opacity:1}100%{transform:translateY(-75vh) translateX(30px);opacity:0}}
+  .hero .wrap{position:relative;z-index:2}
+  .hero h1{font-size:clamp(3.4rem,11vw,8.5rem);font-weight:900;margin:18px 0 10px}
+  .hero h1 em{font-style:italic;font-weight:500;color:var(--brasa-2)}
+  .hero p.lead{font-size:clamp(1.1rem,2.2vw,1.4rem);max-width:620px;color:var(--creme-2)}
+  .hero-info{display:flex;flex-wrap:wrap;gap:14px 28px;margin:28px 0 36px;font-size:.98rem}
+  .hero-info div{display:flex;align-items:center;gap:8px}
+  .hero-info svg{width:18px;height:18px;color:var(--brasa-2)}
+  .ctas{display:flex;flex-wrap:wrap;gap:14px}
+
+  /* NÚMEROS */
+  .numeros{border-top:1px solid var(--linha);border-bottom:1px solid var(--linha);background:var(--carvao-2)}
+  .numeros .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+  .numeros div{padding:34px 18px;text-align:center;border-left:1px solid var(--linha)}
+  .numeros div:first-child{border-left:0}
+  .numeros strong{display:block;font-family:Fraunces,serif;font-size:2.4rem;font-weight:700;color:var(--creme)}
+  .numeros span{font-size:.88rem;color:var(--creme-2)}
+  @media(max-width:720px){.numeros .wrap{grid-template-columns:repeat(2,1fr)}.numeros div:nth-child(3){border-left:0}.numeros div{border-top:1px solid var(--linha)}.numeros div:nth-child(-n+2){border-top:0}}
+
+  section{padding:110px 0}
+  .titulo{font-size:clamp(2.2rem,5vw,3.6rem);font-weight:700;margin:14px 0 22px}
+
+  /* HISTÓRIA */
+  .historia .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:70px;align-items:center}
+  .historia p{color:var(--creme-2);font-size:1.07rem;margin-bottom:18px}
+  .historia p strong{color:var(--creme);font-weight:600}
+  .selo{aspect-ratio:1;border-radius:50%;display:grid;place-items:center;text-align:center;background:radial-gradient(circle at 50% 60%,var(--brasa) 0%,#9c3410 55%,var(--carvao-2) 56%);position:relative;max-width:420px;margin:auto;width:100%}
+  .selo::before{content:"";position:absolute;inset:18px;border:1.5px dashed rgba(246,236,221,.35);border-radius:50%}
+  .selo div{position:relative}
+  .selo small{display:block;letter-spacing:.3em;font-size:.75rem;text-transform:uppercase;opacity:.85}
+  .selo b{display:block;font-family:Fraunces,serif;font-size:clamp(4rem,9vw,6rem);font-weight:900;line-height:1}
+  @media(max-width:860px){.historia .wrap{grid-template-columns:1fr;gap:44px}.selo{max-width:280px}}
+
+  /* PRATOS */
+  .pratos{background:var(--creme);color:var(--carvao)}
+  .pratos .eyebrow{color:var(--brasa)}
+  .pratos .intro{max-width:640px;color:#5a4a3c;font-size:1.07rem}
+  .grade{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:54px}
+  .card{background:#fff;border-radius:var(--raio);padding:34px;position:relative;overflow:hidden;border:1px solid #eadfcd;transition:transform .25s,box-shadow .25s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 24px 50px -30px rgba(23,17,13,.45)}
+  .card.destaque{grid-row:span 2;background:var(--carvao);color:var(--creme);border:0;display:flex;flex-direction:column;justify-content:flex-end;min-height:420px}
+  .card.destaque::before{content:"";position:absolute;inset:-30% -30% auto auto;width:90%;aspect-ratio:1;background:radial-gradient(circle,rgba(226,83,31,.75),transparent 65%)}
+  .card.destaque p{color:var(--creme-2)}
+  .card .ico{width:54px;height:54px;border-radius:14px;display:grid;place-items:center;background:#fbe6d8;color:var(--brasa);margin-bottom:22px;position:relative}
+  .card.destaque .ico{background:rgba(246,236,221,.1);color:var(--brasa-2)}
+  .card .ico svg{width:28px;height:28px}
+  .card h3{font-size:1.65rem;margin-bottom:10px;position:relative}
+  .card.destaque h3{font-size:2.4rem}
+  .card p{color:#5a4a3c;position:relative}
+  .tag{display:inline-block;margin-top:18px;font-size:.78rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:999px;background:var(--brasa);color:#fff;position:relative;align-self:flex-start}
+  @media(max-width:760px){.grade{grid-template-columns:1fr}.card.destaque{grid-row:auto;min-height:340px}}
+
+  /* COMO FUNCIONA */
+  .passos{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:50px;counter-reset:p}
+  .passo{padding:30px;border:1px solid var(--linha);border-radius:var(--raio);background:var(--carvao-2);counter-increment:p}
+  .passo::before{content:"0" counter(p);font-family:Fraunces,serif;font-size:2.6rem;font-weight:900;color:var(--brasa);display:block;margin-bottom:10px}
+  .passo h3{font-size:1.35rem;margin-bottom:8px}
+  .passo p{color:var(--creme-2);font-size:.98rem}
+  @media(max-width:860px){.passos{grid-template-columns:1fr}}
+
+  /* LOCAL */
+  .local{background:var(--carvao-2);border-top:1px solid var(--linha)}
+  .local .wrap{display:grid;grid-template-columns:1fr 1.3fr;gap:50px;align-items:stretch}
+  .info-bloco{margin-top:26px;display:grid;gap:22px}
+  .info-bloco div{display:flex;gap:16px}
+  .info-bloco svg{flex:none;width:24px;height:24px;color:var(--brasa-2);margin-top:3px}
+  .info-bloco b{display:block;font-size:1.05rem}
+  .info-bloco span{color:var(--creme-2)}
+  .mapa{border-radius:var(--raio);overflow:hidden;border:1px solid var(--linha);min-height:420px}
+  .mapa iframe{width:100%;height:100%;min-height:420px;border:0;filter:grayscale(.25) contrast(1.05)}
+  @media(max-width:860px){.local .wrap{grid-template-columns:1fr}}
+
+  /* CTA FINAL */
+  .cta-final{text-align:center;position:relative;overflow:hidden}
+  .cta-final::before{content:"";position:absolute;left:50%;top:100%;transform:translate(-50%,-50%);width:900px;aspect-ratio:1;background:radial-gradient(circle,rgba(226,83,31,.35),transparent 60%)}
+  .cta-final .wrap{position:relative}
+  .cta-final h2{font-size:clamp(2.4rem,6vw,4.4rem);font-weight:900;margin:14px 0 18px}
+  .cta-final p{color:var(--creme-2);max-width:520px;margin:0 auto 34px}
+  .cta-final .ctas{justify-content:center}
+
+  footer{border-top:1px solid var(--linha);padding:30px 0;font-size:.85rem;color:var(--creme-2)}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+  .revela{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+  .revela.on{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.revela{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#topo" class="logo">ROCCO<span>.</span></a>
+    <div class="nav-links">
+      <a href="#historia">História</a>
+      <a href="#pratos">Buffet</a>
+      <a href="#como">Como funciona</a>
+      <a href="#local">Localização</a>
+    </div>
+    <a class="btn btn-brasa" style="padding:10px 20px;font-size:.88rem" href="#local">Como chegar</a>
+  </div>
+</nav>
+
+<header class="hero" id="topo">
+  <div class="faiscas" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="eyebrow">Itapuã · Vila Velha · ES</span>
+    <h1>Rocco<br><em>Restaurante</em></h1>
+    <p class="lead">Buffet completo com churrasco por um valor único. Comida caseira, carne na brasa e a mesa farta de sempre, todos os dias no almoço.</p>
+    <div class="hero-info">
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Todos os dias · 11h às 14h30</div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Rua Dr. Jair de Andrade, 299 – Itapuã</div>
+    </div>
+    <div class="ctas">
+      <a class="btn btn-brasa" href="https://www.google.com/maps/dir/?api=1&destination=Rua+Doutor+Jair+de+Andrade+299+Itapua+Vila+Velha+ES" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg>Traçar rota
+      </a>
+      <a class="btn btn-linha" href="https://www.instagram.com/rocco.restaurante/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@rocco.restaurante
+      </a>
+    </div>
+  </div>
+</header>
+
+<div class="numeros">
+  <div class="wrap">
+    <div><strong>2017</strong><span>servindo Vila Velha</span></div>
+    <div><strong>4,8★</strong><span>nota dos clientes</span></div>
+    <div><strong>29 mil</strong><span>seguidores no Instagram</span></div>
+    <div><strong>7 dias</strong><span>por semana</span></div>
+  </div>
+</div>
+
+<section class="historia" id="historia">
+  <div class="wrap">
+    <div class="revela">
+      <span class="eyebrow">Nossa história</span>
+      <h2 class="titulo">Do bairro, para o bairro.</h2>
+      <p>O Rocco abriu as portas em <strong>2017</strong>, em Itapuã, com uma ideia simples: servir um almoço farto, bem feito e com preço justo para quem mora, trabalha ou passa pela região.</p>
+      <p>Com o tempo, o restaurante virou ponto de encontro. O <strong>buffet livre com churrasco</strong> ganhou fama no boca a boca e nas redes, e hoje reúne famílias, turmas do trabalho e grupos comemorando datas especiais.</p>
+      <p>A receita continua a mesma: comida variada todos os dias, carne saindo da brasa e um atendimento que faz a gente se sentir em casa.</p>
+    </div>
+    <div class="selo revela" aria-hidden="true">
+      <div><small>Desde</small><b>2017</b><small>Itapuã · ES</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="pratos" id="pratos">
+  <div class="wrap">
+    <div class="revela">
+      <span class="eyebrow">O que você encontra</span>
+      <h2 class="titulo">Um buffet completo, do jeito capixaba.</h2>
+      <p class="intro">Você paga um valor único e se serve à vontade: comida e churrasco quantas vezes quiser.</p>
+    </div>
+    <div class="grade">
+      <article class="card destaque revela">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2c1 3 4 4.5 4 8a4 4 0 0 1-8 0c0-1.5.5-2.5 1.5-3.5C9.5 9 11 9.5 11 8c0-2 0-4 1-6z"/><path d="M5 21h14M7 17h10"/></svg></div>
+        <h3>Churrasco na brasa</h3>
+        <p>O carro-chefe da casa. Cortes saindo da churrasqueira direto para o buffet durante todo o almoço, liberados para repetir.</p>
+        <span class="tag">Liberado no buffet</span>
+      </article>
+      <article class="card revela">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11h18a9 9 0 0 1-18 0z"/><path d="M8 7c0-1 1-1 1-2s-1-1-1-2M12 7c0-1 1-1 1-2s-1-1-1-2M16 7c0-1 1-1 1-2s-1-1-1-2"/></svg></div>
+        <h3>Pratos quentes</h3>
+        <p>Variedade de comida caseira preparada todos os dias: arroz, feijão, guarnições e opções que mudam ao longo da semana.</p>
+      </article>
+      <article class="card revela">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 20A7 7 0 0 1 4 13c0-5 4-9 16-9 0 12-4 16-9 16z"/><path d="M4 21c3-6 7-9 11-11"/></svg></div>
+        <h3>Saladas e acompanhamentos</h3>
+        <p>Folhas, legumes e acompanhamentos frescos para montar o prato do seu jeito.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="como">
+  <div class="wrap">
+    <div class="revela">
+      <span class="eyebrow">Como funciona</span>
+      <h2 class="titulo">Simples assim.</h2>
+    </div>
+    <div class="passos">
+      <div class="passo revela"><h3>Chegue entre 11h e 14h30</h3><p>Abrimos todos os dias da semana, inclusive sábados, domingos e feriados.</p></div>
+      <div class="passo revela"><h3>Pague um valor único</h3><p>Um preço fixo e você se serve de comida e churrasco quantas vezes quiser. Também há a opção por quilo.</p></div>
+      <div class="passo revela"><h3>Traga a turma</h3><p>Espaço ideal para almoço em família, equipes de trabalho e comemorações em grupo.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="local" id="local">
+  <div class="wrap">
+    <div class="revela">
+      <span class="eyebrow">Localização</span>
+      <h2 class="titulo">Venha nos visitar.</h2>
+      <div class="info-bloco">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><p><b>Endereço</b><span>Rua Dr. Jair de Andrade, 299<br>Itapuã, Vila Velha – ES · CEP 29101-700</span></p></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><p><b>Horário</b><span>Todos os dias, das 11h às 14h30</span></p></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg><p><b>Instagram</b><span><a href="https://www.instagram.com/rocco.restaurante/" target="_blank" rel="noopener">@rocco.restaurante</a></span></p></div>
+      </div>
+      <div class="ctas" style="margin-top:34px">
+        <a class="btn btn-brasa" href="https://www.google.com/maps/dir/?api=1&destination=Rua+Doutor+Jair+de+Andrade+299+Itapua+Vila+Velha+ES" target="_blank" rel="noopener">Abrir no Google Maps</a>
+        <a class="btn btn-linha" href="https://waze.com/ul?q=Rua%20Doutor%20Jair%20de%20Andrade%20299%20Itapua%20Vila%20Velha&navigate=yes" target="_blank" rel="noopener">Abrir no Waze</a>
+      </div>
+    </div>
+    <div class="mapa revela">
+      <iframe title="Mapa do Rocco Restaurante" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=Rocco+Restaurante,+Rua+Doutor+Jair+de+Andrade+299,+Itapu%C3%A3,+Vila+Velha+-+ES&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<section class="cta-final">
+  <div class="wrap revela">
+    <span class="eyebrow">Hoje tem churrasco</span>
+    <h2>Bateu a fome?<br>O almoço tá servido.</h2>
+    <p>Buffet completo por um valor único, todos os dias das 11h às 14h30, em Itapuã.</p>
+    <div class="ctas">
+      <a class="btn btn-brasa" href="https://www.google.com/maps/dir/?api=1&destination=Rua+Doutor+Jair+de+Andrade+299+Itapua+Vila+Velha+ES" target="_blank" rel="noopener">Traçar rota</a>
+      <a class="btn btn-linha" href="https://www.instagram.com/rocco.restaurante/" target="_blank" rel="noopener">Seguir no Instagram</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="ano"></span> Rocco Restaurante · Itapuã, Vila Velha – ES</span>
+    <span>Site por Fast Developer</span>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('ano').textContent = new Date().getFullYear();
+  const f = document.querySelector('.faiscas');
+  for (let i = 0; i < 26; i++) {
+    const s = document.createElement('span');
+    s.style.left = Math.random() * 100 + '%';
+    s.style.animationDuration = 5 + Math.random() * 7 + 's';
+    s.style.animationDelay = Math.random() * 8 + 's';
+    const t = 2 + Math.random() * 3; s.style.width = s.style.height = t + 'px';
+    f.appendChild(s);
+  }
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), { threshold: .12 });
+  document.querySelectorAll('.revela').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
